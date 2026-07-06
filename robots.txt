@@ -1,1 +1,1 @@
-Sitemap: https://r2bit.com/BitStat2/sitemap.xml
+Sitemap: https://r2bit.com/bitstat2-shiny/sitemap.xml

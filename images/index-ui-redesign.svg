@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 1520" font-family="'ET Book','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif">
+  <defs>
+    <marker id="arr" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto">
+      <path d="M0,0 L6.5,3 L0,6" fill="none" stroke="#9c2a10" stroke-width="1"/>
+    </marker>
+    <style>
+      text{fill:#1a1a1a}
+      .t{font-size:26px}
+      .sub{font-size:13px;fill:#6b6b60;font-style:italic}
+      .h{font-size:15px;fill:#141410}
+      .b{font-size:12.5px;fill:#35352c}
+      .s{font-size:11px;fill:#6b6b60}
+      .tiny{font-size:9.5px;fill:#8a8578}
+      .note{font-size:11.5px;fill:#9c2a10;font-style:italic}
+      .noteb{font-size:11.5px;fill:#35352c}
+      .num{font-size:12px;fill:#9c2a10;font-style:italic}
+      .eyebrow{font-size:10px;fill:#9c2a10;letter-spacing:.22em}
+      .hero-h1{font-size:22px;fill:#141410}
+      .wire{fill:#ffffff;stroke:#c9c5b4;stroke-width:1}
+      .wire2{fill:#fbfaf2;stroke:#c9c5b4;stroke-width:1}
+      .card{fill:#ffffff;stroke:#d8d4c4;stroke-width:1}
+      .hair{stroke:#c9c5b4;stroke-width:1}
+      .hairline{stroke:#d8d4c4;stroke-width:.7}
+      .accent{fill:#9c2a10}
+      .btn{fill:#9c2a10}
+      .btn-ghost{fill:none;stroke:#8a8578;stroke-width:1}
+      .cur{fill:#efece0;stroke:#8a8578;stroke-width:.8}
+      .lead{stroke:#9c2a10;stroke-width:.8;fill:none;stroke-dasharray:1.5 2.5}
+    </style>
+  </defs>
+
+  <rect width="1180" height="1520" fill="#fffff8"/>
+
+  <!-- ================= 표제 ================= -->
+  <text class="t" x="48" y="56">빛스탯2 홈 <tspan font-style="italic">index.qmd</tspan> — UI 전면 개선안</text>
+  <text class="sub" x="48" y="78">2026-07-06 · 짝 저장소 BitStat2-quarto 홈 개편(히어로 → 학습방식 → 커리큘럼 맵 → 각주)을 앱 사이트에 이식 · Tufte 원칙: 잉크는 정보에만</text>
+  <line class="hair" x1="48" y1="94" x2="1132" y2="94"/>
+
+  <!-- ================= 좌측 마진 노트 ================= -->
+  <text class="num" x="48" y="188">① 히어로 — 첫 화면이 곧 주장</text>
+  <text class="noteb" x="48" y="205"><tspan x="48" dy="0">현행 홈은 제목 하나와 카드 나열뿐,</tspan><tspan x="48" dy="15">"이 사이트로 무엇을 하는가"가 없다.</tspan><tspan x="48" dy="15">한 문장 가치 제안 + 즉시 체험 CTA로</tspan><tspan x="48" dy="15">교체. 부제·메타는 회색 소자로 절제.</tspan></text>
+
+  <text class="num" x="48" y="330">② 로딩의 정직성</text>
+  <text class="noteb" x="48" y="347"><tspan x="48" dy="0">shinylive 첫 부팅은 분 단위다(실측:</tspan><tspan x="48" dy="15">콜드 1.5~3분 — 속도 기술검토 참조).</tspan><tspan x="48" dy="15">숨기지 말고 헤어라인 진행바와 함께</tspan><tspan x="48" dy="15">예고한다. 기대 관리가 이탈을 줄인다.</tspan></text>
+
+  <text class="num" x="48" y="470">③ 학습 방식 3단</text>
+  <text class="noteb" x="48" y="487"><tspan x="48" dy="0">"만진다 → 코드를 본다 → 코드로</tspan><tspan x="48" dy="15">배운다"의 여정을 명시. 셋째 칸이</tspan><tspan x="48" dy="15">짝 사이트(Live)로의 다리다.</tspan></text>
+
+  <text class="num" x="48" y="590">④ 추천 앱 스트립</text>
+  <text class="noteb" x="48" y="607"><tspan x="48" dy="0">기존 listing 21장을 전부 나열하지</tspan><tspan x="48" dy="15">않는다. 큐레이션 3장만 남기고</tspan><tspan x="48" dy="15">(quarto listing max-items:3 재사용)</tspan><tspan x="48" dy="15">나머지는 챕터 랜딩에 위임.</tspan></text>
+
+  <text class="num" x="48" y="730">⑤ 커리큘럼 맵 = 목차의 복원</text>
+  <text class="noteb" x="48" y="747"><tspan x="48" dy="0">썸네일 그리드는 순서·범위를 감춘다.</tspan><tspan x="48" dy="15">7챕터×모듈명 텍스트 지도로 전체를</tspan><tspan x="48" dy="15">한 화면에. 이미지 잉크 제거, 글자가</tspan><tspan x="48" dy="15">데이터다. 카드마다 모듈 수 표기.</tspan></text>
+
+  <text class="num" x="48" y="1240">⑥ 각주와 교차링크</text>
+  <text class="noteb" x="48" y="1257"><tspan x="48" dy="0">기술 사정(첫 로딩·캐시)과 라이선스,</tspan><tspan x="48" dy="15">짝 사이트 링크는 본문이 아니라</tspan><tspan x="48" dy="15">각주 위치에 둔다 — Tufte의 사이드</tspan><tspan x="48" dy="15">노트 관례를 페이지 끝에 적용.</tspan></text>
+
+  <!-- ================= 중앙: 개선안 와이어프레임 ================= -->
+  <text class="s" x="300" y="120" font-style="italic">개선안 — 한 페이지 위계 (위→아래로 주장·체험·지도·각주)</text>
+  <rect class="wire2" x="300" y="130" width="570" height="1180" rx="3"/>
+
+  <!-- 히어로 -->
+  <text class="eyebrow" x="330" y="168">BITSTAT2 — 오픈 통계 패키지</text>
+  <text class="hero-h1" x="330" y="200">슬라이더를 움직이며</text>
+  <text class="hero-h1" x="330" y="228">눈으로 배우는 통계</text>
+  <text class="b" x="330" y="258"><tspan>설치 없이 브라우저에서 </tspan><tspan font-weight="bold">Shiny 앱을 직접 조작</tspan><tspan>합니다.</tspan></text>
+  <text class="b" x="330" y="276">분포·검정·회귀의 모수를 만지면 그래프가 즉시 응답합니다.</text>
+  <text class="s" x="330" y="302">shinylive · webR — 설치·계정 불필요 <tspan fill="#c9c5b4">—</tspan> 짝 사이트: 코드로 배우는 <tspan font-style="italic">BitStat2 Live</tspan></text>
+
+  <rect class="btn" x="330" y="320" width="150" height="30" rx="2"/>
+  <text x="352" y="339" font-size="12" fill="#fffff8">인기 앱 바로 체험 →</text>
+  <rect class="btn-ghost" x="492" y="320" width="110" height="30" rx="2"/>
+  <text class="b" x="514" y="339">커리큘럼 보기</text>
+
+  <text class="s" x="330" y="378">앱 첫 로딩 약 1~2분 — 이후 방문은 캐시로 단축됩니다</text>
+  <line x1="330" y1="388" x2="840" y2="388" stroke="#d8d4c4" stroke-width="2"/>
+  <line x1="330" y1="388" x2="470" y2="388" stroke="#9c2a10" stroke-width="2"/>
+
+  <line class="hairline" x1="330" y1="412" x2="840" y2="412"/>
+
+  <!-- 학습 방식 3단 -->
+  <text class="h" x="330" y="442">인터랙티브 앱</text>
+  <text class="s" x="330" y="459"><tspan x="330" dy="0">만지며 직관을 얻는다.</tspan><tspan x="330" dy="14">모수↔그래프 즉시 반응.</tspan></text>
+  <text class="h" x="510" y="442">R 코드 탭</text>
+  <text class="s" x="510" y="459"><tspan x="510" dy="0">같은 분석의 R 코드를</tspan><tspan x="510" dy="14">앱 옆에서 그대로 읽는다.</tspan></text>
+  <text class="h" x="690" y="442">코드 실습판 <tspan class="note">→ Live</tspan></text>
+  <text class="s" x="690" y="459"><tspan x="690" dy="0">짝 사이트에서 코드를 고쳐</tspan><tspan x="690" dy="14">실행하며 확인한다.</tspan></text>
+
+  <line class="hairline" x1="330" y1="500" x2="840" y2="500"/>
+
+  <!-- 추천 앱 스트립 -->
+  <text class="h" x="330" y="528">이번 주 추천 앱</text>
+  <text class="tiny" x="700" y="528">listing · max-items: 3 · sort: date-modified</text>
+  <rect class="card" x="330" y="540" width="160" height="92"/>
+  <rect x="330" y="540" width="160" height="52" fill="#efece0"/>
+  <text class="s" x="338" y="612">연속형 분포</text>
+  <text class="tiny" x="338" y="626">01 데이터 · 2026-07-06</text>
+  <rect class="card" x="505" y="540" width="160" height="92"/>
+  <rect x="505" y="540" width="160" height="52" fill="#efece0"/>
+  <text class="s" x="513" y="612">중심극한정리</text>
+  <text class="tiny" x="513" y="626">05 추론 · LIVE 연동</text>
+  <rect class="card" x="680" y="540" width="160" height="92"/>
+  <rect x="680" y="540" width="160" height="52" fill="#efece0"/>
+  <text class="s" x="688" y="612">회귀분석</text>
+  <text class="tiny" x="688" y="626">06 회귀 · 2026-07-05</text>
+
+  <line class="hairline" x1="330" y1="656" x2="840" y2="656"/>
+
+  <!-- 커리큘럼 맵 -->
+  <text class="h" x="330" y="686">커리큘럼 — 7개 영역 · 24개 앱</text>
+  <text class="tiny" x="742" y="686">● 앱 제공 · ○ 준비 중</text>
+
+  <!-- row 1 -->
+  <rect class="card" x="330" y="700" width="245" height="128"/>
+  <text class="num" x="342" y="722">01</text>
+  <text class="h" x="368" y="722">데이터 <tspan class="tiny">4개 앱</tspan></text>
+  <text class="s" x="342" y="741"><tspan x="342" dy="0">이산형 분포 · 연속형 분포</tspan><tspan x="342" dy="15">연속형 분포 적합 · 표본추출</tspan></text>
+  <text class="tiny" x="342" y="816">코드로 배우기 → Live 01</text>
+
+  <rect class="card" x="595" y="700" width="245" height="128"/>
+  <text class="num" x="607" y="722">02</text>
+  <text class="h" x="633" y="722">탐색적 데이터 분석 <tspan class="tiny">4개 앱</tspan></text>
+  <text class="s" x="607" y="741"><tspan x="607" dy="0">기술통계 개념 · 단변량 · 다변량</tspan><tspan x="607" dy="15">워드 클라우드</tspan></text>
+  <text class="tiny" x="607" y="816">코드로 배우기 → Live 02</text>
+
+  <!-- row 2 -->
+  <rect class="card" x="330" y="842" width="245" height="128"/>
+  <text class="num" x="342" y="864">03</text>
+  <text class="h" x="368" y="864">시각화 <tspan class="tiny">2개 앱</tspan></text>
+  <text class="s" x="342" y="883"><tspan x="342" dy="0">데이터 시각화</tspan><tspan x="342" dy="15">그래프 문법 (esquisse)</tspan></text>
+  <text class="tiny" x="342" y="958">코드로 배우기 → Live 03</text>
+
+  <rect class="card" x="595" y="842" width="245" height="128"/>
+  <text class="num" x="607" y="864">04</text>
+  <text class="h" x="633" y="864">통계 검정 <tspan class="tiny">5개 앱</tspan></text>
+  <text class="s" x="607" y="883"><tspan x="607" dy="0">x-점수 확률 · 단일 평균 · 단일 비율</tspan><tspan x="607" dy="15">이표본 평균차 · 2-비율</tspan></text>
+  <text class="tiny" x="607" y="958">코드로 배우기 → Live 04</text>
+
+  <!-- row 3 -->
+  <rect class="card" x="330" y="984" width="245" height="128"/>
+  <text class="num" x="342" y="1006">05</text>
+  <text class="h" x="368" y="1006">추론 <tspan class="tiny">2개 앱</tspan></text>
+  <text class="s" x="342" y="1025"><tspan x="342" dy="0">중심극한정리 <tspan class="accent">●</tspan> Live 연동</tspan><tspan x="342" dy="15">신뢰구간</tspan></text>
+  <text class="tiny" x="342" y="1100">코드로 배우기 → Live 05</text>
+
+  <rect class="card" x="595" y="984" width="245" height="128"/>
+  <text class="num" x="607" y="1006">06</text>
+  <text class="h" x="633" y="1006">회귀분석 <tspan class="tiny">2개 앱</tspan></text>
+  <text class="s" x="607" y="1025"><tspan x="607" dy="0">상관분석과 단순 회귀</tspan><tspan x="607" dy="15">회귀분석</tspan></text>
+  <text class="tiny" x="607" y="1100">코드로 배우기 → Live 06</text>
+
+  <!-- row 4 -->
+  <rect class="card" x="330" y="1126" width="245" height="128"/>
+  <text class="num" x="342" y="1148">07</text>
+  <text class="h" x="368" y="1148">통계이론 <tspan class="tiny">4개 앱 + 1 준비 ○</tspan></text>
+  <text class="s" x="342" y="1167"><tspan x="342" dy="0">대수의 법칙 · 최대우도추정</tspan><tspan x="342" dy="15">표본 크기 · 군집분석</tspan></text>
+  <text class="tiny" x="342" y="1242">코드로 배우기 → Live 07</text>
+
+  <!-- 각주 -->
+  <line class="hairline" x1="595" y1="1140" x2="595" y2="1140"/>
+  <text class="s" x="595" y="1152" font-style="italic"><tspan x="595" dy="0">각주 — shinylive 앱은 첫 방문 시</tspan><tspan x="595" dy="15">런타임을 내려받습니다(이후 캐시).</tspan><tspan x="595" dy="15">콘텐츠 라이선스 CC BY-NC-SA 4.0.</tspan><tspan x="595" dy="15">코드 학습 트랙: BitStat2 Live.</tspan><tspan x="595" dy="15">데이터·코드: github.com/bit2r</tspan></text>
+
+  <!-- ================= 우측: 현행 구조와 대비 ================= -->
+  <text class="s" x="900" y="120" font-style="italic">현행 — 동형 반복 (위계 없음)</text>
+  <rect class="cur" x="900" y="130" width="232" height="380" rx="3"/>
+  <g>
+    <text class="tiny" x="916" y="152">title: 오픈 통계 패키지 / BitStat2</text>
+    <!-- repeated blocks -->
+    <g>
+      <text class="s" x="916" y="176"># 데이터</text>
+      <rect class="card" x="916" y="184" width="60" height="34"/><rect class="card" x="984" y="184" width="60" height="34"/><rect class="card" x="1052" y="184" width="60" height="34"/>
+      <text class="s" x="916" y="240"># EDA</text>
+      <rect class="card" x="916" y="248" width="60" height="34"/><rect class="card" x="984" y="248" width="60" height="34"/><rect class="card" x="1052" y="248" width="60" height="34"/>
+      <text class="s" x="916" y="304"># 시각화</text>
+      <rect class="card" x="916" y="312" width="60" height="34"/><rect class="card" x="984" y="312" width="60" height="34"/><rect class="card" x="1052" y="312" width="60" height="34"/>
+      <text class="s" x="916" y="368"># 통계검정 …</text>
+      <rect class="card" x="916" y="376" width="60" height="34"/><rect class="card" x="984" y="376" width="60" height="34"/><rect class="card" x="1052" y="376" width="60" height="34"/>
+      <text class="tiny" x="916" y="436">× 7회 반복 (추론·회귀·이론)</text>
+      <text class="tiny" x="916" y="452">= 썸네일 21장, 스크롤 6~7화면</text>
+      <text class="tiny" x="916" y="468">가치 제안·안내문·교차링크 없음</text>
+      <text class="tiny" x="916" y="484">최근수정순 정렬 → 순서가 매번 변동</text>
+    </g>
+  </g>
+  <path class="lead" d="M1016,510 C1016,540 900,540 878,560" marker-end="url(#arr)"/>
+  <text class="note" x="920" y="556">개선안으로 대체</text>
+
+  <!-- 개선 원칙 -->
+  <text class="num" x="900" y="608">개선 원칙 (Tufte)</text>
+  <text class="noteb" x="900" y="626"><tspan x="900" dy="0">· 장식 잉크 삭감 — 자리만 차지하는</tspan><tspan x="900" dy="15">  placeholder 썸네일 21장 → 3장</tspan><tspan x="900" dy="18">· 글자가 지도다 — 모듈명 텍스트</tspan><tspan x="900" dy="15">  커리큘럼이 그리드보다 정보밀도 높음</tspan><tspan x="900" dy="18">· 위계 — 주장(히어로) → 방법(3단)</tspan><tspan x="900" dy="15">  → 지도(커리큘럼) → 각주 순서</tspan><tspan x="900" dy="18">· 정직 — 로딩 시간을 숨기지 않는다</tspan></text>
+
+  <!-- 구현 노트 -->
+  <text class="num" x="900" y="790">구현 노트</text>
+  <text class="noteb" x="900" y="808"><tspan x="900" dy="0">· front matter: page-layout: full,</tspan><tspan x="900" dy="15">  toc: false, css: assets/home.css</tspan><tspan x="900" dy="15">· 본문은 ```{=html} 블록 — 짝 저장소</tspan><tspan x="900" dy="15">  index.qmd·home.css 구조 재사용</tspan><tspan x="900" dy="15">  (bs-hero / bs-how / bs-map 클래스)</tspan><tspan x="900" dy="15">· listing은 추천 스트립 1개만 유지</tspan><tspan x="900" dy="15">  (id: featured, max-items: 3)</tspan><tspan x="900" dy="15">· 챕터 카드 링크: pages/NN_topic.qmd</tspan><tspan x="900" dy="15">  (기존 랜딩 페이지 그대로 활용)</tspan><tspan x="900" dy="15">· 교차링크는 절대 URL(CLAUDE.md 규약)</tspan><tspan x="900" dy="15">· 팔레트·서체는 Live 홈과 통일하되</tspan><tspan x="900" dy="15">  악센트는 본 사이트 벽돌색 유지</tspan></text>
+
+  <text class="num" x="900" y="1010">남는 결정 (사용자 판단)</text>
+  <text class="noteb" x="900" y="1028"><tspan x="900" dy="0">· 추천 3개를 자동(최근수정)으로 둘지</tspan><tspan x="900" dy="15">  수동 큐레이션할지</tspan><tspan x="900" dy="18">· 히어로 CTA의 "인기 앱"을 무엇으로</tspan><tspan x="900" dy="15">  삼을지 (제안: 연속형 분포)</tspan><tspan x="900" dy="18">· 챕터 카드에 준비 중(○) 모듈을</tspan><tspan x="900" dy="15">  노출할지 여부</tspan></text>
+
+  <!-- ================= 하단 캡션 ================= -->
+  <line class="hair" x1="48" y1="1440" x2="1132" y2="1440"/>
+  <text class="s" x="48" y="1462" font-style="italic">그림 — BitStat2-shiny 홈 전면 개선안. 좌측 번호 노트 ①–⑥은 중앙 와이어프레임의 해당 구획을 설명한다. 우측은 현행 구조의 문제와 이식 원칙.</text>
+  <text class="tiny" x="48" y="1480">참고: BitStat2-quarto index.qmd·assets/home.css (2026-07-06 개편) · 속도 실측치는 documents/tech_document/2026-07-06_shinylive_R_vs_Python_속도_기술검토.md</text>
+</svg>

@@ -1,102 +1,188 @@
 ---
-title: "오픈 통계 패키지"
-subtitle: "BitStat2"
-fig-format: svg
-editor:
-  markdown: 
-    wrap: 72
-format:
-  html:
-    code-fold: false
-    code-tools: true
+engine: knitr
+pagetitle: "빛스탯2 — 오픈 통계 패키지"
+page-layout: full
+toc: false
+css: assets/home.css
 listing:
-  - id: stat-data
+  - id: featured
     max-items: 3
-    contents: 
+    contents:
       - pages/01_data
-    sort: "date-modified desc" 
-    type: grid
-    image-placeholder: assets/BitStat.png
-  - id: stat-eda
-    max-items: 3
-    contents: 
       - pages/02_eda
-    sort: "date-modified desc" 
-    type: grid
-    image-placeholder: assets/BitStat.png
-  - id: stat-viz
-    max-items: 3
-    contents: 
       - pages/03_viz
-    sort: "date-modified desc" 
-    type: grid
-    image-placeholder: assets/BitStat.png    
-  - id: stat-testing
-    max-items: 3
-    contents: 
       - pages/04_testing
-    sort: "date-modified desc" 
-    type: grid
-    image-placeholder: assets/BitStat.png    
-  - id: stat-infer
-    max-items: 3
-    contents: 
       - pages/05_infer
-    sort: "date-modified desc" 
-    type: grid
-    image-placeholder: assets/BitStat.png
-  - id: stat-reg
-    max-items: 3
-    contents: 
       - pages/06_reg
-    sort: "date-modified desc" 
+      - pages/07_theory
+    sort: "date-modified desc"
     type: grid
     image-placeholder: assets/BitStat.png
-  - id: stat-theory
-    max-items: 3
-    contents: 
-      - pages/07_theory
-    sort: "date-modified desc" 
-    type: grid
-    image-placeholder: assets/BitStat.png    
 ---
 
-# [데이터](pages/01_data.qmd)
+```{=html}
+<div class="bs-home">
 
-::: {#stat-data}
+<!-- ================= 히어로 ================= -->
+<section class="bs-hero">
+  <div class="bs-eyebrow">BitStat2 — 오픈 통계 패키지</div>
+  <div class="bs-h1">슬라이더를 움직이며<br>눈으로 배우는 통계</div>
+  <p class="bs-lede">
+    설치 없이 브라우저에서 <strong>Shiny 앱을 직접 조작</strong>합니다.
+    분포·검정·회귀의 모수를 만지면 그래프가 즉시 응답하고,
+    같은 분석의 <strong>R 코드</strong>를 앱 옆에서 그대로 읽을 수 있습니다.
+  </p>
+  <div class="bs-hero-meta">
+    <span>shinylive · webR — 브라우저 WebAssembly R</span>
+    <span>설치·계정 불필요</span>
+    <span>짝 사이트: 코드로 배우는 BitStat2 Live (준비 중)</span>
+  </div>
+  <div class="bs-cta">
+    <a class="bs-btn bs-btn-primary" href="pages/01_data/dist_continuous/index.html">인기 앱 바로 체험 →</a>
+    <a class="bs-btn bs-btn-ghost" href="#curriculum">커리큘럼 보기</a>
+  </div>
+  <p class="bs-loading-note">
+    앱 첫 로딩에 <b>약 1~2분</b>이 걸립니다 — R 런타임을 브라우저 안에
+    내려받아 구동하기 때문입니다. 이후 방문은 캐시로 단축됩니다.
+  </p>
+</section>
+
+<!-- ================= 학습 방식 ================= -->
+<section class="bs-how">
+  <div>
+    <h3>인터랙티브 앱 <code>Shiny</code></h3>
+    <p>만지며 직관을 얻습니다. 모수를 바꾸면 그래프가 즉시 반응합니다.</p>
+  </div>
+  <div>
+    <h3>R 코드 탭 <code>R</code></h3>
+    <p>같은 분석의 R 코드를 앱 옆 탭에서 그대로 읽습니다.</p>
+  </div>
+  <div>
+    <h3>코드 실습판 <code>Live</code></h3>
+    <p>짝 사이트에서 코드를 직접 고쳐 실행하며 확인합니다. (순차 공개 중)</p>
+  </div>
+</section>
+
+<!-- ================= 추천 앱 ================= -->
+<section class="bs-featured">
+  <div class="bs-featured-head">
+    <h2>최근 갱신 앱</h2>
+    <span class="bs-legend">전체 목록은 아래 커리큘럼에서</span>
+  </div>
+</section>
+</div>
+```
+
+::: {#featured}
 :::
 
+```{=html}
+<div class="bs-home">
 
-# [EDA](pages/02_eda.qmd)
+<!-- ================= 커리큘럼 맵 ================= -->
+<section class="bs-map" id="curriculum">
+  <div class="bs-map-head">
+    <h2>커리큘럼</h2>
+    <span class="bs-legend"><b>●</b> 23개 앱 — 모두 브라우저에서 바로 실행</span>
+  </div>
+  <div class="bs-grid">
 
-::: {#stat-eda}
-:::
+  <div class="bs-ch">
+    <div class="bs-ch-no">01</div>
+    <h3><a href="pages/01_data.html">데이터</a></h3>
+    <p class="bs-ch-sub">데이터 생성과 분포 · 4개 앱</p>
+    <ul>
+      <li><a href="pages/01_data/dist_discrete/index.html">이산형 분포</a></li>
+      <li><a href="pages/01_data/dist_continuous/index.html">연속형 분포</a></li>
+      <li><a href="pages/01_data/dist_fitting/index.html">연속형 분포 적합</a></li>
+      <li><a href="pages/01_data/sampling_method/index.html">대표적 표본추출 방법</a></li>
+    </ul>
+    <span class="bs-ch-cross">코드로 배우기 → Live 01 (준비 중)</span>
+  </div>
 
-# [시각화](pages/03_viz.qmd)
+  <div class="bs-ch">
+    <div class="bs-ch-no">02</div>
+    <h3><a href="pages/02_eda.html">탐색적 데이터 분석</a></h3>
+    <p class="bs-ch-sub">EDA — 요약과 구조 파악 · 4개 앱</p>
+    <ul>
+      <li><a href="pages/02_eda/desc_stat/index.html">기술통계 개념 이해</a></li>
+      <li><a href="pages/02_eda/univariate_stat/index.html">단변량 기술통계</a></li>
+      <li><a href="pages/02_eda/multivariate_stat/index.html">다변량 기술통계</a></li>
+      <li><a href="pages/02_eda/wordcloud/index.html">워드 클라우드</a></li>
+    </ul>
+    <span class="bs-ch-cross">코드로 배우기 → Live 02 (준비 중)</span>
+  </div>
 
-::: {#stat-viz}
-:::
+  <div class="bs-ch">
+    <div class="bs-ch-no">03</div>
+    <h3><a href="pages/03_viz.html">시각화</a></h3>
+    <p class="bs-ch-sub">그래프 문법으로 보는 데이터 · 2개 앱</p>
+    <ul>
+      <li><a href="pages/03_viz/viz/index.html">데이터 시각화</a></li>
+      <li><a href="pages/03_viz/esquisse/index.html">그래프 문법 (esquisse)</a></li>
+    </ul>
+    <span class="bs-ch-cross">코드로 배우기 → Live 03 (준비 중)</span>
+  </div>
 
+  <div class="bs-ch">
+    <div class="bs-ch-no">04</div>
+    <h3><a href="pages/04_testing.html">통계 검정</a></h3>
+    <p class="bs-ch-sub">평균과 비율 검정 · 5개 앱</p>
+    <ul>
+      <li><a href="pages/04_testing/x_score/index.html">x-점수 확률계산</a></li>
+      <li><a href="pages/04_testing/one_mean/index.html">단일 평균 가설 검정</a></li>
+      <li><a href="pages/04_testing/one_prop/index.html">단일 비율 가설 검정</a></li>
+      <li><a href="pages/04_testing/two_means/index.html">이표본 평균차이 검정</a></li>
+      <li><a href="pages/04_testing/two_prop/index.html">2-비율 가설 검정</a></li>
+    </ul>
+    <span class="bs-ch-cross">코드로 배우기 → Live 04 (준비 중)</span>
+  </div>
 
-# [통계검정](pages/04_testing.qmd)
+  <div class="bs-ch">
+    <div class="bs-ch-no">05</div>
+    <h3><a href="pages/05_infer.html">추론</a></h3>
+    <p class="bs-ch-sub">표본에서 모집단으로 · 2개 앱</p>
+    <ul>
+      <li><a href="pages/05_infer/clt/index.html">중심극한정리</a></li>
+      <li><a href="pages/05_infer/ci/index.html">신뢰구간</a></li>
+    </ul>
+    <span class="bs-ch-cross">코드로 배우기 → Live 05 (중심극한정리 실습 준비 중)</span>
+  </div>
 
-::: {#stat-testing}
-:::
+  <div class="bs-ch">
+    <div class="bs-ch-no">06</div>
+    <h3><a href="pages/06_reg.html">회귀분석</a></h3>
+    <p class="bs-ch-sub">관계의 모형화 · 2개 앱</p>
+    <ul>
+      <li><a href="pages/06_reg/corr_reg/index.html">상관분석과 단순 회귀분석</a></li>
+      <li><a href="pages/06_reg/reg/index.html">회귀분석</a></li>
+    </ul>
+    <span class="bs-ch-cross">코드로 배우기 → Live 06 (준비 중)</span>
+  </div>
 
-# [추론](pages/05_infer.qmd)
+  <div class="bs-ch">
+    <div class="bs-ch-no">07</div>
+    <h3><a href="pages/07_theory.html">통계이론</a></h3>
+    <p class="bs-ch-sub">기초 이론과 응용 · 4개 앱</p>
+    <ul>
+      <li><a href="pages/07_theory/lln/index.html">대수의 법칙</a></li>
+      <li><a href="pages/07_theory/mle/index.html">최대우도추정</a></li>
+      <li><a href="pages/07_theory/sample_size/index.html">표본 크기</a></li>
+      <li><a href="pages/07_theory/clustering/index.html">군집분석</a></li>
+    </ul>
+    <span class="bs-ch-cross">코드로 배우기 → Live 07 (준비 중)</span>
+  </div>
 
-::: {#stat-infer}
-:::
+  </div>
+</section>
 
-# [회귀분석](pages/06_reg.qmd)
+<!-- ================= 푸터 노트 ================= -->
+<p class="bs-note">
+  shinylive 앱은 첫 방문 시 R 런타임과 패키지를 내려받습니다(이후 캐시).
+  콘텐츠 라이선스는 CC BY-NC-SA 4.0, 소스는
+  <a href="https://github.com/bit2r/BitStat2">github.com/bit2r/BitStat2</a>에 있습니다.
+  코드 학습 트랙(BitStat2 Live)은 순차 공개 예정입니다.
+</p>
 
-::: {#stat-reg}
-:::
-
-
-# [이론](pages/07_theory.qmd)
-
-::: {#stat-theory}
-:::
-
-
+</div>
+```

@@ -180,7 +180,7 @@ listing:
 <p class="bs-note">
   shinylive 앱은 첫 방문 시 R 런타임과 패키지를 내려받습니다(이후 캐시).
   콘텐츠 라이선스는 CC BY-NC-SA 4.0, 소스는
-  <a href="https://github.com/bit2r/BitStat2">github.com/bit2r/BitStat2</a>에 있습니다.
+  <a href="https://github.com/bit2r/bitstat2-shiny">github.com/bit2r/bitstat2-shiny</a>에 있습니다.
   코드 학습 트랙(BitStat2 Live)은 순차 공개 예정입니다.
 </p>
 

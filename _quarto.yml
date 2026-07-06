@@ -20,7 +20,7 @@ engine: knitr
 
 website:
   title: "빗스탯2"
-  site-url: https://r2bit.com/BitStat2/
+  site-url: https://r2bit.com/bitstat2-shiny/
   # Universal Analytics(UA-)는 2023-07 종료로 더 이상 지표를 수집하지 못함.
   # GA4 속성 발급 후 아래를 "G-XXXXXXX" 측정 ID로 교체하고 주석 해제할 것.
   # google-analytics: "UA-229551680-1"
@@ -38,7 +38,7 @@ website:
       - text: "BitStat"
         href: pages/BitStat.qmd
       - icon: github
-        href: https://github.com/bit2r/BitStat2
+        href: https://github.com/bit2r/bitstat2-shiny
       - icon: facebook
         href: https://www.facebook.com/groups/tidyverse
       - icon: discord
